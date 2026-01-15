@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>상점 - 호씨네 총기상점</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #1a1a1a; color: white; font-family: 'Pretendard', sans-serif; }
+        .container { max-width: 1000px; }
+        .category-title { border-left: 5px solid #c5a059; padding-left: 15px; margin: 50px 0 25px; color: #c5a059; font-weight: bold; }
+        .card { background: #252525; border: 1px solid #333; color: white; transition: 0.3s; overflow: hidden; }
+        .card:hover { border-color: #c5a059; transform: translateY(-5px); }
+        /* 사진이 잘 보이도록 크기와 비율을 고정했습니다 */
+        .card img { height: 250px; width: 100%; object-fit: cover; background-color: #333; }
+        .price { color: #c5a059; font-weight: bold; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <!-- <img src="../static/bear.jpg" alt=""  : 상위폴더로 나가는거> -->
+         <!-- <img src="./static/bear.jpg" alt=""> -->
+        <div class="d-flex justify-content-between align-items-center mb-5">
+            <h1 style="color: #c5a059; margin: 0;">PREMIUM SHOP</h1>
+            <a href="/" class="btn btn-outline-warning">← 메인으로</a>
+        </div>
+
+        <h3 class="category-title">자동소총 (Assault Rifles)</h3>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="{{ url_for('static', filename='images/m4a1.webp') }}" alt="M4A1">
+                    <div class="card-body">
+                        <h5>H-Custom M4A1</h5>
+                        <p class="gun-desc">미군 특수부대의 표준을 한 단계 업그레이드했습니다. 초정밀 가공된 프리플로팅 배럴과 저반동 버퍼 시스템을 장착하여 근접전과 중거리 교전에서 압도적인 명중률을 보장합니다.</p>
+                        <p class="price">₩ 4,500,000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="{{ url_for('static', filename='images/ak47.webp') }}" alt="AK47">
+                    <div class="card-body">
+                        <h5>AK-47 Platinum</h5>
+                        <p class="gun-desc">전설적인 신뢰성에 품격을 더했습니다. 플래티넘 피니시 처리를 통해 부식을 완벽히 차단했으며, 시베리아의 혹한과 사막의 먼지 폭풍 속에서도 단 한 번의 오작동 없는 격발을 약속합니다.</p>
+                        <p class="price">₩ 3,800,000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-title">저격총 (Sniper Rifles)</h3>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="{{ url_for('static', filename='images/sniper.jpeg') }}" alt="Sniper">
+                    <div class="card-body">
+                        <h4 class="gun-name">Shadow Hunter .338</h4>
+                        <p class="gun-desc">소리 없는 죽음의 전령입니다. .338 라푸아 매그넘 탄환을 사용하여 1,500m 밖의 목표물도 정밀하게 타격합니다. 최첨단 야간 투시 스코프 장착이 가능한 피카티니 레일이 포함되어 있습니다.</p>
+                        <p class="price">₩ 9,750,000</p>
+                    
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="{{ url_for('static', filename='images/m82.jpg') }}" alt="M82">
+                    <div class="card-body">
+                        <h5>Barrett M82 Custom</h5>
+                        <p class="gun-desc">대물 저격총의 제왕입니다. 장갑차의 장갑마저 관통하는 파괴력을 지녔으며, 호씨네만의 특수 총구 제퇴기를 장착하여 거대한 구경임에도 불구하고 다루기 쉬운 반동을 구현했습니다.</p>
+                        <p class="price">₩ 18,500,000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-title">권총 (Pistols)</h3>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="{{ url_for('static', filename='images/glock.jpeg') }}" alt="Glock">
+                    <div class="card-body">
+                        <h5>Glock 19 Gen5</h5>
+                        <p class="gun-desc">완벽한 은닉성과 신속한 대응을 위한 최적의 선택입니다. 폴리머 프레임의 가벼움과 15발의 넉넉한 장탄수를 갖추었으며, 호씨네 커스텀 트리거를 적용해 방아쇠 당김이 매우 부드럽습니다.</p>
+                        <p class="price">₩ 1,200,000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="{{ url_for('static', filename='images/d-eagle.jpeg') }}" alt="Desert Eagle">
+                    <div class="card-body">
+                        <h5>Desert Eagle .50 Gold</h5>
+                        <p class="gun-desc">부와 권력, 그리고 강력한 한 방의 상징입니다. 24K 순금 도금으로 마감된 외관은 소장 가치를 극대화하며, .50 AE 탄환의 압도적인 파괴력은 적에게 공포를 선사합니다.</p>
+                        <p class="price">₩ 5,500,000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
